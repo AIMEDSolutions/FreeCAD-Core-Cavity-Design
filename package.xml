@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>Core Cavity Design</name>
+  <description>Core and cavity of injection molds from a plastic part: shrinkage, layout, parting surfaces, mold split, sliders and punches</description>
+  <version>0.9.0</version>
+  <date>2026-12-26</date>
+  <maintainer email="aimedsolutionspk@gmail.com">Zaki ur Rahman</maintainer>
+  <license file="LICENSE">LGPL-2.1-or-later</license>
+  <url type="repository" branch="main">https://github.com/AIMEDSolutions/FreeCAD-Core-Cavity-Design</url>
+  <url type="readme">https://github.com/AIMEDSolutions/FreeCAD-Core-Cavity-Design/blob/main/README.md</url>
+  <url type="bugtracker">https://github.com/AIMEDSolutions/FreeCAD-Core-Cavity-Design/issues</url>
+  <icon>moldwb/icons/Workbench.svg</icon>
+  <content>
+    <workbench>
+      <name>Core Cavity Design</name>
+      <classname>MoldDesignWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <icon>moldwb/icons/Workbench.svg</icon>
+      <freecadmin>1.0.0</freecadmin>
+      <tag>mold</tag>
+      <tag>injection molding</tag>
+      <tag>core and cavity</tag>
+      <tag>parting surface</tag>
+    </workbench>
+  </content>
+</package>
